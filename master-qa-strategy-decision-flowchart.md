@@ -1,14 +1,10 @@
 # Master QA Strategy Decision Map
 
-This version is redesigned for **GitHub readability**.
-
-Instead of one oversized diagram, this file gives:
+This decision map helps get answers for a new or an existing QA Team. Please read below
 
 - **1 master overview flowchart**
 - **5 smaller zoom-in flowcharts**
 - **1 final release decision flowchart**
-
-That makes it much easier to open, skim, and explain in interviews.
 
 ---
 
@@ -37,7 +33,7 @@ flowchart TD
     L --> M[Go / Conditional Go / No-Go]
 ```
 
-**Interview line:**
+**Milestone 1:**
 I start with risk, choose the right validation layer, pick the framework and execution platform, define the evidence, and then decide whether any AI or workflow investment is actually needed.
 
 ---
@@ -56,7 +52,7 @@ flowchart TD
     E --> H[Smoke / sanity only]
 ```
 
-**Use this for:**
+**Milestone 2:**
 - how much testing is enough
 - risk-based testing discussion
 - release prioritization
@@ -75,7 +71,7 @@ flowchart TD
     B -->|Infra / config / middleware| G[Environment validation]
 ```
 
-**Use this for:**
+**Milestone 3:**
 - API vs UI discussion
 - test pyramid discussion
 - avoiding unnecessary E2E growth
@@ -102,13 +98,15 @@ flowchart TD
     F -->|Need same runtime everywhere| K[Containerized execution]
 ```
 
-**Use this for:**
+**Milestone 4:**
 - Selenium vs Playwright
 - Azure vs Jenkins vs AWS
 - cloud vs local execution
 
 ---
-
+**Milestone 5:**
+- Decide what & how to implement or not from below mentioned 5 to 7 decion charts
+  
 ## 5) Pipeline and Evidence Decision
 
 ```mermaid
@@ -197,7 +195,7 @@ flowchart TD
     F -->|Evidence healthy| I[Go]
 ```
 
-**Interview line:**
+**Core Strategy:**
 I do not make release decisions from pass percentage alone. I combine risk, execution evidence, blocker status, failure patterns, and business impact.
 
 ---
