@@ -33,7 +33,7 @@ flowchart TD
     L --> M[Go / Conditional Go / No-Go]
 ```
 
-**Milestone 1:**
+**Root Strategy:**
 I start with risk, choose the right validation layer, pick the framework and execution platform, define the evidence, and then decide whether any AI or workflow investment is actually needed.
 
 ---
@@ -52,7 +52,7 @@ flowchart TD
     E --> H[Smoke / sanity only]
 ```
 
-**Milestone 2:**
+**Milestone 1:**
 - how much testing is enough
 - risk-based testing discussion
 - release prioritization
@@ -71,7 +71,7 @@ flowchart TD
     B -->|Infra / config / middleware| G[Environment validation]
 ```
 
-**Milestone 3:**
+**Milestone 2:**
 - API vs UI discussion
 - test pyramid discussion
 - avoiding unnecessary E2E growth
@@ -98,13 +98,13 @@ flowchart TD
     F -->|Need same runtime everywhere| K[Containerized execution]
 ```
 
-**Milestone 4:**
+**Milestone 3:**
 - Selenium vs Playwright
 - Azure vs Jenkins vs AWS
 - cloud vs local execution
 
 ---
-**Milestone 5:**
+**Milestone 4:**
 - Decide what & how to implement or not from below mentioned 5 to 7 decion charts
   
 ## 5) Pipeline and Evidence Decision
@@ -195,7 +195,7 @@ flowchart TD
     F -->|Evidence healthy| I[Go]
 ```
 
-**Core Strategy:**
+**Decision Strategy:**
 I do not make release decisions from pass percentage alone. I combine risk, execution evidence, blocker status, failure patterns, and business impact.
 
 ---
@@ -213,3 +213,8 @@ flowchart LR
     G --> H[AI help only if needed]
     H --> I[Release decision]
 ```
+
+**Final Milestone:**
+I make final decision for QA Team which defines our project continous deliverables for the complete lifespan of the project.
+
+---
