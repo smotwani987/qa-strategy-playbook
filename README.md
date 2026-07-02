@@ -1,6 +1,6 @@
 # QA Strategy Playbook
 
-A quick visual portfolio of how I approach QA strategy, automation, CI/CD quality gates, Selenium, Playwright, test management, and AI-assisted QA.
+A quick visual portfolio of how I approach QA strategy, automation, CI/CD quality gates, Selenium, Playwright, test management, cloud execution, and AI-assisted QA.
 
 This repo is designed to be skimmed quickly. Every strategy is shown as a small flowchart first, then a few practical bullets.
 
@@ -11,9 +11,10 @@ flowchart LR
     A[Requirement or change] --> B[Risk check]
     B --> C[Test strategy]
     C --> D[Automation choice]
-    D --> E[CI/CD quality gate]
-    E --> F[Evidence: report, trace, logs]
-    F --> G[Release decision]
+    D --> E[Execution platform choice]
+    E --> F[CI/CD quality gate]
+    F --> G[Evidence: report, trace, logs]
+    G --> H[Release decision]
 ```
 
 ## What I bring
@@ -26,7 +27,21 @@ flowchart TD
     A --> E[API + UI validation strategy]
     A --> F[CI/CD quality gates]
     A --> G[ADO test management + traceability]
-    A --> H[AI-assisted failure analysis]
+    A --> H[Azure, Jenkins, AWS execution decisions]
+    A --> I[AI-assisted failure analysis]
+```
+
+## Platform decision mindset
+
+```mermaid
+flowchart TD
+    A[Framework testing need] --> B{Team ecosystem}
+    B --> C[Azure DevOps heavy team]
+    C --> D[Prefer Azure-based testing]
+    B --> E[Custom enterprise CI]
+    E --> F[Prefer Jenkins pipeline]
+    B --> G[Cloud-native AWS app]
+    G --> H[Prefer AWS-based execution]
 ```
 
 ## Playwright vs Selenium position
@@ -40,6 +55,21 @@ flowchart TD
     E --> F[Prefer Selenium]
     B --> G[Enterprise transition phase]
     G --> H[Run both with clear ownership boundaries]
+```
+
+
+## Modern quality strategy layer
+
+```mermaid
+flowchart TD
+    A[QA problem] --> B{Need project knowledge?}
+    B -->|Yes| C[RAG]
+    B -->|No| D{Need controlled multi-step AI flow?}
+    D -->|Yes| E[LangGraph workflow]
+    D -->|No| F[Normal automation code]
+    C --> G[Grounded AI report]
+    E --> G
+    F --> G
 ```
 
 ## How to read this repo
@@ -58,8 +88,12 @@ flowchart LR
 - `02-playwright-strategy/README.md`
 - `03-selenium-strategy/README.md`
 - `09-scenario-strategy-cards/README.md`
+- `10-modern-quality-strategy-cards/README.md`
+- `09-scenario-strategy-cards/azure-based-testing-strategy.md`
+- `09-scenario-strategy-cards/jenkins-pipeline-framework-testing.md`
+- `09-scenario-strategy-cards/aws-based-framework-testing.md`
 - `08-interview-ready/30-second-pitch.md`
 
 ## Interview line
 
-I use automation as part of a broader QA strategy: understand risk, choose the right framework, create stable tests, run them through CI/CD gates, and produce evidence that helps teams make release decisions.
+I use automation as part of a broader QA strategy: understand risk, choose the right framework and execution platform, create stable tests, run them through CI/CD gates, and produce evidence that helps teams make release decisions.

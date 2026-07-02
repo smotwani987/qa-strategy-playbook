@@ -25,3 +25,16 @@ flowchart TD
 ## Interview line
 
 I do not start from test cases. I start from risk, then decide the right validation layer and execution strategy.
+
+
+## AI extension
+
+```mermaid
+flowchart LR
+    A[Automation evidence] --> B[RAG memory]
+    B --> C[LangGraph workflow]
+    C --> D[AI HTML report]
+    D --> E[Human release decision]
+```
+
+Open `10-modern-quality-strategy-cards/README.md` for the AI strategy cards.

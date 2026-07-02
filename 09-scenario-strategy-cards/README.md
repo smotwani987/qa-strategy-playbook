@@ -16,10 +16,12 @@ flowchart TD
 - `selenium-session-persistence-parallel.md`
 - `playwright-auth-state-parallel.md`
 - `threadsafe-driver-parallel.md`
-- `locator-strategy-selenium-playwright.md`
-- `ci-smoke-regression-gate.md`
-- `ai-failure-analysis.md`
+- `azure-based-testing-strategy.md`
+- `jenkins-pipeline-framework-testing.md`
+- `aws-based-framework-testing.md`
+- `browserstack-vs-grid-decision.md`
+- `pr-vs-nightly-execution-strategy.md`
 
 ## Interview line
 
-These cards show how I solve practical automation problems using condition-based strategy, not generic theory.
+These cards show how I solve practical QA problems using quick condition-based strategy, not generic theory.
