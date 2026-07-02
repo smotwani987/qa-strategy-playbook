@@ -113,6 +113,6 @@ flowchart LR
 - `09-scenario-strategy-cards/aws-based-framework-testing.md`
 - `08-interview-ready/30-second-pitch.md`
 
-## Interview line
+## Quality Strategy Decision Flow
 
 I use automation as part of a broader QA strategy: understand risk, choose the right framework and execution platform, create stable tests, run them through CI/CD gates, and produce evidence that helps teams make release decisions.
