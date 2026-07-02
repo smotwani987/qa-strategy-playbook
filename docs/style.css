@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 48px 20px;
+}
+.hero {
+  padding: 32px;
+  border-radius: 24px;
+  background: #111827;
+  border: 1px solid #334155;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #93c5fd;
+  font-size: 12px;
+}
+h1 {
+  font-size: 48px;
+  margin: 8px 0;
+}
+.flow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 28px 0;
+}
+.flow div, .cards article {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  padding: 18px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.cards h2 {
+  margin-top: 0;
+  color: #bfdbfe;
+}
