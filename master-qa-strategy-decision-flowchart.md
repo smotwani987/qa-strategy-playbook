@@ -215,8 +215,3 @@ flowchart LR
     G --> H[AI help only if needed]
     H --> I[Release decision]
 ```
-
-**Best use of this file:**
-- keep it in `00-start-here/`
-- open it first in interviews
-- use each small diagram as a talking point
