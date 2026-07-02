@@ -58,6 +58,24 @@ flowchart TD
 ```
 
 
+
+## Quality investment decision layer
+
+```mermaid
+flowchart TD
+    A[Project bottleneck] --> B{What needs improvement?}
+    B --> C[Scenario coverage]
+    C --> D[Scenario assistant]
+    B --> E[Automation backlog]
+    E --> F[Scripting assistant]
+    B --> G[PR risk]
+    G --> H[PR quality assistant]
+    B --> I[Failure noise]
+    I --> J[Failure analysis assistant]
+    B --> K[Release uncertainty]
+    K --> L[Release risk assistant]
+```
+
 ## Modern quality strategy layer
 
 ```mermaid
@@ -89,6 +107,7 @@ flowchart LR
 - `03-selenium-strategy/README.md`
 - `09-scenario-strategy-cards/README.md`
 - `10-modern-quality-strategy-cards/README.md`
+- `11-quality-investment-decision-cards/README.md`
 - `09-scenario-strategy-cards/azure-based-testing-strategy.md`
 - `09-scenario-strategy-cards/jenkins-pipeline-framework-testing.md`
 - `09-scenario-strategy-cards/aws-based-framework-testing.md`

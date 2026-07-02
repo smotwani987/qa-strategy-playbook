@@ -19,3 +19,15 @@ flowchart TD
 ## Interview line
 
 This playbook shows how I decide what to test, where to automate, how to stabilize execution, and how to prove release readiness.
+
+
+## Decision cards
+
+```mermaid
+flowchart LR
+    A[Project pain] --> B[Choose smallest useful assistant]
+    B --> C[Measure value]
+    C --> D[Scale only if useful]
+```
+
+Open `11-quality-investment-decision-cards/README.md` for AI/assistant investment decisions.

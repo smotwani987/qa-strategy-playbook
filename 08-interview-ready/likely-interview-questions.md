@@ -22,3 +22,19 @@ flowchart TD
 ## Interview line
 
 For senior roles, answer with condition, strategy, trade-off, and evidence.
+
+
+## Modern QA decision questions
+
+```mermaid
+flowchart TD
+    A[Interviewer asks AI strategy] --> B[Start with bottleneck]
+    B --> C[Pick assistant]
+    C --> D[Explain review + metric]
+```
+
+- Which AI assistant would you build first for a project?
+- When do you need scenario generation vs scripting support?
+- When should PR review be assisted?
+- When does failure analysis need memory or RAG?
+- How do you avoid overusing agents?
